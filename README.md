@@ -129,4 +129,4 @@ It needs two repository secrets: `API_USERNAME` and `API_PASSWORD` (**Settings â
 
 ## Credits
 
-Based on [generic-api-test-framework](https://github.com/bishnu-das1191/generic-api-test-framework) by Bishnu Das, reworked for the Restful Booker API.
+Based on [generic-api-test-framework](https://github.com/bishnu-das1191/generic-api-test-framework) by Bishnu Das, with the tests and framework structure rewritten.
