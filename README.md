@@ -126,7 +126,3 @@ Both folders are git-ignored.
 `.github/workflows/ci.yml` runs the tests on every push and pull request to `main`, every day at midnight (IST), and whenever you start it from the **Actions** tab, where you can choose `qa` or `uat`. It uploads the reports after each run.
 
 It needs two repository secrets: `API_USERNAME` and `API_PASSWORD` (**Settings → Secrets and variables → Actions**).
-
-## Credits
-
-Based on [generic-api-test-framework](https://github.com/bishnu-das1191/generic-api-test-framework) by Bishnu Das, with the tests and framework structure rewritten.
