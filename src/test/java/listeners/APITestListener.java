@@ -1,5 +1,7 @@
 package listeners;
 
+import java.util.Arrays;
+
 import org.testng.ITestContext;
 import org.testng.ITestListener;
 import org.testng.ITestResult;
@@ -15,7 +17,11 @@ public class APITestListener implements ITestListener {
 	ThreadLocal<ExtentTest> extentTest=new ThreadLocal<ExtentTest>();
     
     public void onTestStart(ITestResult result) {
-    	extentTest.set(extent.createTest(result.getMethod().getMethodName(), result.getMethod().getDescription()));
+    	String name=result.getMethod().getMethodName();
+    	if(result.getParameters().length > 0) {
+    		name+=""+Arrays.toString(result.getParameters());
+    	}
+    	extentTest.set(extent.createTest(name, result.getMethod().getDescription()));
     }
 
     public void onTestSuccess(ITestResult result) {
